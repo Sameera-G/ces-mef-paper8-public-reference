@@ -1,0 +1,18 @@
+{
+  "synthetic_only": true,
+  "not_paper8_original_results": true,
+  "not_neurological_patient_data": true,
+  "seed": 8112026,
+  "validation_cases": 650,
+  "test_cases": 1300,
+  "reporting_scores": [
+    "availability",
+    "reliability",
+    "EC",
+    "conflict",
+    "SES"
+  ],
+  "reference_prediction": "normalized weighted average of synthetic local probabilities; not trained CES-MEF evidential head",
+  "design_note": "simulated ground-truth labels are generated independently of SES and reporting thresholds; scenario distributions are illustrative and can still favor particular metrics",
+  "interpretation": "descriptive synthetic method comparison only; cannot establish clinical or patient-level superiority"
+}

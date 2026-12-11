@@ -1,0 +1,10 @@
+configuration,mean_EC,mean_SES,mean_conflict,mean_illustrative_uncertainty,mean_Brier_fixed_local_prediction
+full,0.27132,0.253603,0.045137,0.746397,0.176306
+delta_zero_no_conflict_discount,0.27132,0.27132,0.045137,0.72868,0.176306
+quality_gate_neutral,0.27132,0.253808,0.044662,0.746192,0.175851
+reliability_gate_neutral,0.27132,0.253571,0.045203,0.746429,0.176371
+ood_penalty_neutral,0.32789,0.306546,0.045217,0.693454,0.17618
+temporal_penalty_neutral,0.299745,0.280147,0.04515,0.719853,0.176252
+no_admissibility,0.273843,0.255206,0.048849,0.744794,0.17584
+delta_0_5,0.27132,0.262012,0.045137,0.737988,0.176306
+delta_2,0.27132,0.239006,0.045137,0.760994,0.176306
