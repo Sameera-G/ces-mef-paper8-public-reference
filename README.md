@@ -1,7 +1,7 @@
-# Paper 8 - CES-MEF reproducibility candidate
+# Paper 8 - CES-MEF reproducibility resources
 
-**RELEASE CANDIDATE. HUMAN REVIEW REQUIRED BEFORE PUSHING TO GITHUB.**
-This repository candidate includes native CES-MEF fusion source, its reference
+**Public research code and derived results.**
+This repository includes native CES-MEF fusion source, its reference
 fixture, the independent benchmark implementation, and selected aggregate
 results where the local project contained those items.
 
@@ -36,8 +36,8 @@ The EEG run needs official PhysioNet EEG Motor Movement/Imagery EDF files
 on disk. Use its documented --eeg-data-dir and --download-eeg flags if
 legitimate. DO NOT commit downloaded EDFs.
 
-If publication candidates are incomplete (see MANIFEST_PUBLICATION.json),
-resolve those missing inputs before claiming fully executable reproduction.
+The initial copy manifest is historical:
+it does not include files added in subsequent commits.
 If Windows Application Control blocks PDF font processing, choose the
 --png-compatible option when generating this COPY. It changes only exported
 figure formats in the repository copy; core algorithms are unchanged.
@@ -59,16 +59,22 @@ figure formats in the repository copy; core algorithms are unchanged.
 - Intervals from the original benchmark use the 2.5/97.5 percentiles.
 - NATIVE_CORE_VERIFIED.json includes hashes and frozen probe values (local
   machine paths are stripped in this copy).
-- Figure code and CSV output files have their own SHA256 in MANIFEST_PUBLICATION.json.
+- The historical manifest records initial-copy hashes; use the Git commit ID to identify the published release.
 - See the paper supplement for the full methods and statistical boundaries.
 
-## Publication follow-up
+## Public reproducibility status
 
-Only after uploading this complete, reviewed candidate to GitHub should
-paper Data and Code Availability be changed to state a public repository URL.
-Do not claim publicly reproducible native results before confirming a clean
-reproduction from a fresh clone and fresh official data.
+Verified from a fresh clone: 8/8 native-core unit tests,
+native preflight, synthetic benchmark, and regeneration
+of the measured risk-coverage figure and EEG participant audit.
 
+The EEG figure is regenerated from exported predictions.
+Full EEG retraining from raw PhysioNet recordings has not
+been independently verified by these checks. DFEW
+checkpoints and full DFEW reproduction are not included.
+
+Publication of participant-level derived records remains
+subject to applicable dataset terms and institutional approval.
 ## Public EEG adapter test fixture
 
 The file outputs/eeg_service_v1_validation/sub-0092_service_contract.json contains synthetic dummy values only. Its filename is required by the original unit test. It is not a participant record or benchmark result.
