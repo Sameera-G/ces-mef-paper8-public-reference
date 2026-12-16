@@ -63,3 +63,6 @@ Only after uploading this complete, reviewed candidate to GitHub should
 paper Data and Code Availability be changed to state a public repository URL.
 Do not claim publicly reproducible native results before confirming a clean
 reproduction from a fresh clone and fresh official data.
+
+## Public EEG adapter test fixture
+The file outputs/eeg_service_v1_validation/sub-0092_service_contract.json contains synthetic dummy values only. Its filename is required by the original unit test. It is not a participant record or benchmark result.
