@@ -1,0 +1,111 @@
+{
+  "core_sha256": "94ec196a333780e1dca1d749fd6fbe8733c58e6dddea44e02b8ff779f4a34616",
+  "contracts_sha256": "e77cc357ab10ba63637a427056919b15df89cbc044c7590253cf88e52ae545ae",
+  "compute_signature": "(contracts: 'Sequence[FusionModalityContract]', parameters: 'FusionParameters', state_dimension: 'str', *, projected_latents: 'Sequence[np.ndarray] | None' = None, eps: 'float' = 1e-08) -> 'StateFusionResult'",
+  "parameters_signature": "(eta: 'np.ndarray', clinical_admissibility: 'np.ndarray', temporal_lambda: 'np.ndarray', alpha_q: 'float' = 1.0, alpha_r: 'float' = 1.0, alpha_o: 'float' = 1.0, conflict_delta: 'float' = 1.0) -> None",
+  "contract_signature": "(modality: 'str', z: 'np.ndarray', local_probabilities: 'np.ndarray', reliability: 'np.ndarray', uncertainty: 'np.ndarray', prediction_mask: 'np.ndarray', quality: 'float', ood_score: 'float', temporal_age: 'float | None', temporal_age_available: 'bool', availability: 'int', status: 'str', explanation: 'Any', model_version: 'Any', provenance: 'dict[str, Any]') -> None",
+  "core_path": "[REMOVED LOCAL MACHINE PATH]",
+  "mode": "NATIVE_CORE_EXPERIMENT",
+  "mapping": "local test fixture synthetic_contract + frozen native compute_state_fusion",
+  "fixture_sha256": "11dbd1e87f5a5fc7c11444ab7525f958c910990185ebf881398dce80c67753a0",
+  "fixture_signature": "(modality: 'str', *, probability: 'float', quality: 'float' = 1.0, reliability: 'float' = 1.0, uncertainty: 'float' = 0.0, ood_score: 'float' = 0.0, availability: 'int' = 1) -> 'FusionModalityContract'",
+  "controlled_matrix_state_columns": 6,
+  "controlled_admissibility_is_not_clinically_validated": true,
+  "fusion_parameter_source": "controlled ELEC default; frozen replay required",
+  "fusion_parameter_values": {
+    "eta": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "clinical_admissibility": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "temporal_lambda": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "alpha_q": 1.0,
+    "alpha_r": 1.0,
+    "alpha_o": 1.0,
+    "conflict_delta": 1.0
+  },
+  "frozen_probe_3source": {
+    "ec": 0.7440725174214686,
+    "ses": 0.7424807530354363,
+    "conflict": 0.0021392597478919403
+  },
+  "frozen_probe_residual": {
+    "ec": 0.0,
+    "ses": -0.0,
+    "conflict": -0.0
+  },
+  "native_probe_verified": true,
+  "parameter_array_layout": "matrix6"
+}

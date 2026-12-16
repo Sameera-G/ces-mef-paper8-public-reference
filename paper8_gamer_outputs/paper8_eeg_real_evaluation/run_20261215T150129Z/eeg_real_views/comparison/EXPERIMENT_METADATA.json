@@ -1,0 +1,13 @@
+{
+  "status": "NATIVE_CORE_INDEPENDENT_OUTCOME",
+  "sample_count": 540,
+  "test_subjects": 6,
+  "source": "native CES-MEF compute_state_fusion",
+  "prediction_source": "Single shared fixed predictor; NOT a clinical trained Beta head",
+  "selective_confidence": "binary predictive entropy; NOT trained Beta U",
+  "fitted_policy_solver": "NumPy-only standardized L2 logistic Newton optimizer; no scikit-learn dependency (Windows kit 1.1)",
+  "metric": "AUGRC trapezoidal generalized risk: cumulative accepted errors / full N with origin (0,0)",
+  "cohort_scope": "REAL_EEG_TWO_SENSOR_VIEWS",
+  "fixed_labels_independent_of_ses": true,
+  "test_labels_used_for_thresholds": false
+}

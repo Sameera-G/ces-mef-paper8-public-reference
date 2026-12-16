@@ -1,0 +1,52 @@
+{
+  "data": {
+    "dataset": "PhysioNet EEG Motor Movement/Imagery v1.0.0",
+    "doi": "10.13026/C28G6P",
+    "license": "ODC-By 1.0",
+    "runs": [
+      3,
+      7,
+      11
+    ],
+    "subject_count": 30,
+    "source_files": 90,
+    "trial_count": 1350,
+    "target": "T1 vs T2 actual movement",
+    "modalities": "One EEG recording split into two sensor-region views; NOT multimodal clinical data."
+  },
+  "model": {
+    "views": {
+      "left": {
+        "train_n": 810,
+        "validation_n": 270,
+        "frozen_validation_accuracy_proxy": 0.4703703703703704,
+        "features": [
+          "left_alpha",
+          "left_lowbeta",
+          "left_highbeta",
+          "left_variance"
+        ],
+        "ood_train_quantiles": [
+          2.1793824700405673,
+          3.859445778463056
+        ]
+      },
+      "right": {
+        "train_n": 810,
+        "validation_n": 270,
+        "frozen_validation_accuracy_proxy": 0.5,
+        "features": [
+          "right_alpha",
+          "right_lowbeta",
+          "right_highbeta",
+          "right_variance"
+        ],
+        "ood_train_quantiles": [
+          2.2816855777187257,
+          3.8780787261957586
+        ]
+      }
+    },
+    "important_caveat": "Right-region EEG data are mapped to RET fixture slot for a two-view methodological test. This is NOT a retinal observation. No clinical admissibility is inferred."
+  }
+}

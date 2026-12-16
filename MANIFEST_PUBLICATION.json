@@ -1,0 +1,249 @@
+{
+  "publication_status": "LOCAL_COPY_NEEDS_MANUAL_REVIEW_BEFORE_GITHUB",
+  "created_utc": "2026-12-16T15:16:48.444082+00:00",
+  "png_only_reporting_change": true,
+  "row_level_data_included": false,
+  "review_files_included": false,
+  "file_manifest": [
+    {
+      "path": "src/ces_mef/fusion/core_v1.py",
+      "group": "native_core",
+      "source_sha256": "94ec196a333780e1dca1d749fd6fbe8733c58e6dddea44e02b8ff779f4a34616",
+      "copy_sha256": "b0db44be0ce0a1a7503ef95962c3926f205f56dfdfa50b2adc9e1c27b8e71cef",
+      "copy_size": 15859,
+      "source_warnings": []
+    },
+    {
+      "path": "src/ces_mef/fusion/contracts.py",
+      "group": "native_core",
+      "source_sha256": "e77cc357ab10ba63637a427056919b15df89cbc044c7590253cf88e52ae545ae",
+      "copy_sha256": "f6e20303b49a69d0fc5b451c00c9ffacae794f0f037dc7246c2021a5df3a3c87",
+      "copy_size": 9562,
+      "source_warnings": []
+    },
+    {
+      "path": "tests/test_fusion_core_v1.py",
+      "group": "native_core",
+      "source_sha256": "11dbd1e87f5a5fc7c11444ab7525f958c910990185ebf881398dce80c67753a0",
+      "copy_sha256": "3633c0425a700fa860ada164f38cc882d8df161e29703c606098e61b7b8bed8b",
+      "copy_size": 6568,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/RUN_PAPER8_EXPERIMENTS.py",
+      "group": "benchmark",
+      "source_sha256": "853c99188ef76bc307f2b1cd39f47eb925de4cda69deba6e3df9832185e8ccae",
+      "copy_sha256": "853c99188ef76bc307f2b1cd39f47eb925de4cda69deba6e3df9832185e8ccae",
+      "copy_size": 17923,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/__init__.py",
+      "group": "benchmark",
+      "source_sha256": "d148e37c7bc1816e23f32f909ad1cc87809ebb5d7e03c9fecac2f3936ac0da4a",
+      "copy_sha256": "d148e37c7bc1816e23f32f909ad1cc87809ebb5d7e03c9fecac2f3936ac0da4a",
+      "copy_size": 90,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/amigos.py",
+      "group": "benchmark",
+      "source_sha256": "3a6d3c732cd5fed8c7f17f9c586a5faef53c3e84cc316003e18650cba5e05c2e",
+      "copy_sha256": "3a6d3c732cd5fed8c7f17f9c586a5faef53c3e84cc316003e18650cba5e05c2e",
+      "copy_size": 7008,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/data.py",
+      "group": "benchmark",
+      "source_sha256": "ef656c4509387d570e29305e79fea833a8272f3e19e911b3ef95170d8852a7c5",
+      "copy_sha256": "ef656c4509387d570e29305e79fea833a8272f3e19e911b3ef95170d8852a7c5",
+      "copy_size": 12097,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/metrics.py",
+      "group": "benchmark",
+      "source_sha256": "12969844947e850cceb47ab620988dfc6cb42a71990060033463b71b95eead87",
+      "copy_sha256": "12969844947e850cceb47ab620988dfc6cb42a71990060033463b71b95eead87",
+      "copy_size": 7939,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/mri.py",
+      "group": "benchmark",
+      "source_sha256": "d65a9fd9581fd0ead7d6b166bf5329b1d79c4ad06ed22b60b59ff4609ef4984c",
+      "copy_sha256": "d65a9fd9581fd0ead7d6b166bf5329b1d79c4ad06ed22b60b59ff4609ef4984c",
+      "copy_size": 7603,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/native_bridge.py",
+      "group": "benchmark",
+      "source_sha256": "304b0955997ac35e7f47b3403bd106e9479e3e1977601484e112028411d50be4",
+      "copy_sha256": "304b0955997ac35e7f47b3403bd106e9479e3e1977601484e112028411d50be4",
+      "copy_size": 16016,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/reporting.py",
+      "group": "benchmark",
+      "source_sha256": "fa918a83d1ab0f8aa619690441adf48adc8d7394b32d1a57bd17a627d7689469",
+      "copy_sha256": "0d0d90f51293f1506b82cb9b572ee42f6af3332c6f51019be506aaa0d24ffa4f",
+      "copy_size": 10211,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_independent_benchmark/paper8_study/soft_ml.py",
+      "group": "benchmark",
+      "source_sha256": "1715951f3de6f48947ff4285729767f0761ed84fb17228daed1f3cb10da579c1",
+      "copy_sha256": "1715951f3de6f48947ff4285729767f0761ed84fb17228daed1f3cb10da579c1",
+      "copy_size": 3920,
+      "source_warnings": []
+    },
+    {
+      "path": "PAPER8_CESMEF_OBSERVABILITY_SHEAF_EXPERIMENTS.py",
+      "group": "controlled_method",
+      "source_sha256": "8ab753d27ec1a597ee129002b1e3659762793a2b1cd9372cf6414be8016b722b",
+      "copy_sha256": "8ab753d27ec1a597ee129002b1e3659762793a2b1cd9372cf6414be8016b722b",
+      "copy_size": 24660,
+      "source_warnings": []
+    },
+    {
+      "path": "outputs/paper8/final_package/TABLE_2_predictive_performance.csv",
+      "group": "controlled_results",
+      "source_sha256": "9ab5544ec7b233e80c45bb63b7b0c07bd9520b7071df62d28fe4bfeb064559e6",
+      "copy_sha256": "9ab5544ec7b233e80c45bb63b7b0c07bd9520b7071df62d28fe4bfeb064559e6",
+      "copy_size": 1085,
+      "source_warnings": []
+    },
+    {
+      "path": "outputs/paper8/final_package/TABLE_3_controlled_fusion_behavior.csv",
+      "group": "controlled_results",
+      "source_sha256": "4ea42a118167d746aea5c06b78ffe6090a346638e149d222adf2f5a63990e567",
+      "copy_sha256": "4ea42a118167d746aea5c06b78ffe6090a346638e149d222adf2f5a63990e567",
+      "copy_size": 978,
+      "source_warnings": []
+    },
+    {
+      "path": "outputs/paper8/final_package/CONTROLLED_FUSION_RAW.json",
+      "group": "controlled_results",
+      "source_sha256": "18dcb43258e0db4b90f51bce7e0d15ceff0015764c8d144f3024c9342e3c3332",
+      "copy_sha256": "18dcb43258e0db4b90f51bce7e0d15ceff0015764c8d144f3024c9342e3c3332",
+      "copy_size": 94727,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_png_retry/run_20261215T145906Z/synthetic/baseline_comparison.csv",
+      "group": "synthetic_results",
+      "source_sha256": "75570a589d801f8c97d48d49b1a4f568440560f3f6de136f44c8e8a9312a8074",
+      "copy_sha256": "75570a589d801f8c97d48d49b1a4f568440560f3f6de136f44c8e8a9312a8074",
+      "copy_size": 1192,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_png_retry/run_20261215T145906Z/synthetic/paired_bootstrap_differences.csv",
+      "group": "synthetic_results",
+      "source_sha256": "e78cfb78b63e7546d692a6649b5374abb730f495832142c71bd47bb91afd6cb8",
+      "copy_sha256": "e78cfb78b63e7546d692a6649b5374abb730f495832142c71bd47bb91afd6cb8",
+      "copy_size": 980,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_png_retry/run_20261215T145906Z/synthetic/risk_coverage_points.csv",
+      "group": "synthetic_results",
+      "source_sha256": "1a9c66ea2b3df13407205b96f38c77fc5397bc159252ab495761dd1b3ac56b8a",
+      "copy_sha256": "1a9c66ea2b3df13407205b96f38c77fc5397bc159252ab495761dd1b3ac56b8a",
+      "copy_size": 37175,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_png_retry/run_20261215T145906Z/synthetic/EXPERIMENT_METADATA.json",
+      "group": "synthetic_results",
+      "source_sha256": "86efade017a9148d3c4a086843bd65396c4e7a905981783513e7aca7f108bb4d",
+      "copy_sha256": "0d10beb1f4e2b7f635eb08d6623a1edaa3c286211892b14cb7a84e8332e697ff",
+      "copy_size": 677,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_png_retry/run_20261215T145906Z/NATIVE_CORE_VERIFIED.json",
+      "group": "synthetic_results",
+      "source_sha256": "2bbed2b5d45ec5a0cd76d4943aa1497dc244f66614cd452a44a512be0226b110",
+      "copy_sha256": "52726f8251e485b41e90fe0c2b9e72fda3f4c01c18890b8c57b58123c36f604f",
+      "copy_size": 3061,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/eeg_real_views/comparison/baseline_comparison.csv",
+      "group": "eeg_results",
+      "source_sha256": "2da5ea78f999abc4ef96fb6771cfafd0f360505892daa69205854331d7caab17",
+      "copy_sha256": "2da5ea78f999abc4ef96fb6771cfafd0f360505892daa69205854331d7caab17",
+      "copy_size": 1355,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/eeg_real_views/comparison/paired_bootstrap_differences.csv",
+      "group": "eeg_results",
+      "source_sha256": "d908805531cd4cdd5de6f9626322c022620da591d64343fb7209e3cada79d563",
+      "copy_sha256": "d908805531cd4cdd5de6f9626322c022620da591d64343fb7209e3cada79d563",
+      "copy_size": 964,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/eeg_real_views/comparison/risk_coverage_points.csv",
+      "group": "eeg_results",
+      "source_sha256": "491a67414440ce77ba49bd99337452b2df06580f55844cdd49e7f90f3179e265",
+      "copy_sha256": "491a67414440ce77ba49bd99337452b2df06580f55844cdd49e7f90f3179e265",
+      "copy_size": 201743,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/eeg_real_views/comparison/EXPERIMENT_METADATA.json",
+      "group": "eeg_results",
+      "source_sha256": "f44321e4b92fd4ba47cead7efec95d5fdd94df62e1cbb216f912af160e838f52",
+      "copy_sha256": "11ebcb3e93f42d7199896a887ec891f12e8956b5bd4c3978625ac7234aea1aa1",
+      "copy_size": 678,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/eeg_real_views/DATASET_AND_TRAINING_METADATA.json",
+      "group": "eeg_results",
+      "source_sha256": "30650e80f059624f35cad7093e280c465f117afb8cd347d5e697c2d16b04a4a2",
+      "copy_sha256": "1dfd85dd258c4f47782a5f2b28d27ace6e5a2d093e0e3de09e9a0c4f4d0ca10e",
+      "copy_size": 1386,
+      "source_warnings": []
+    },
+    {
+      "path": "paper8_gamer_outputs/paper8_eeg_real_evaluation/run_20261215T150129Z/NATIVE_CORE_VERIFIED.json",
+      "group": "eeg_results",
+      "source_sha256": "2bbed2b5d45ec5a0cd76d4943aa1497dc244f66614cd452a44a512be0226b110",
+      "copy_sha256": "52726f8251e485b41e90fe0c2b9e72fda3f4c01c18890b8c57b58123c36f604f",
+      "copy_size": 3061,
+      "source_warnings": []
+    },
+    {
+      "path": "tools/PAPER8_PLOT_NATIVE_RESULTS.py",
+      "group": "kit_generated",
+      "copy_sha256": "3daa5508dcb3f91d4d6235618f0a7c536162721b75c285b1664d4fefb72bc355",
+      "copy_size": 4229
+    },
+    {
+      "path": "derived_results/EEG_PER_SUBJECT_HOLDOUT_DIAGNOSTICS.csv",
+      "group": "kit_generated",
+      "copy_sha256": "91999088675ab5397be888d84c06e998b822675bf850125187f8995f7811893d",
+      "copy_size": 467
+    },
+    {
+      "path": "figures/FIG_native_core_measured_risk_coverage.pdf",
+      "group": "kit_generated",
+      "copy_sha256": "92ee68ff3aac22da44feeeab3c049342ed6ed3749cedccaaac2ca947c15e45a8",
+      "copy_size": 22061
+    },
+    {
+      "path": "figures/FIG_native_core_AUGRC_comparison.pdf",
+      "group": "kit_generated",
+      "copy_sha256": "3f62647602628e0a70a9595ea9229f9bab1d7dc47d5118b9247b50584db0595d",
+      "copy_size": 49671
+    }
+  ]
+}

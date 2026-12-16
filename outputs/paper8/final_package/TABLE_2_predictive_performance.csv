@@ -1,0 +1,8 @@
+Subsystem,Dataset,Validation,Metric,Result,Dispersion,Claim boundary
+RETINA,IDRiD,LOCKED_EXTERNAL,Macro-F1,0.425016,,Retinal subsystem performance only; not neurological multimodal fusion performance.
+RETINA,IDRiD,LOCKED_EXTERNAL,Accuracy,0.411765,,Retinal subsystem performance only; not neurological multimodal fusion performance.
+RETINA,IDRiD,LOCKED_EXTERNAL,Balanced Accuracy,0.502031,,Retinal subsystem performance only; not neurological multimodal fusion performance.
+FACE,DFEW,FIVE_FOLD_COMPLETE_R6,Accuracy,0.639228,SD=0.009624905411729976,Facial-expression subsystem performance only; not neurological diagnosis.
+FACE,DFEW,FIVE_FOLD_COMPLETE_R6,Balanced Accuracy,0.544108,SD=0.017944405602396716,Facial-expression subsystem performance only; not neurological diagnosis.
+FACE,DFEW,FIVE_FOLD_COMPLETE_R6,Macro-F1,0.547180,SD=0.01651371232440445,Facial-expression subsystem performance only; not neurological diagnosis.
+FACE,DFEW,FIVE_FOLD_COMPLETE_R6,Weighted-F1,0.639424,SD=0.011036437422671273,Facial-expression subsystem performance only; not neurological diagnosis.

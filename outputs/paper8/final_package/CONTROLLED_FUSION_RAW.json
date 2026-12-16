@@ -1,0 +1,3470 @@
+{
+  "evidence_class": "CONTROLLED_SYNTHETIC_INTEGRATION",
+  "scientific_boundary": "Real CES-MEF fusion core with synthetic standardized contracts; integration/mathematical-behavior evidence only, not patient-level clinical validation.",
+  "fusion_function": "ces_mef.fusion.core_v1.compute_state_fusion",
+  "fusion_source": "src/ces_mef/fusion/core_v1.py",
+  "fusion_source_sha256": "94EC196A333780E1DCA1D749FD6FBE8733C58E6DDDEA44E02B8FF779F4A34616",
+  "state_dimension": "ELEC",
+  "brain_states": [
+    "STR",
+    "ELEC",
+    "COG",
+    "MOT",
+    "AFF",
+    "FUNC"
+  ],
+  "field_map": {
+    "probability": "local_probabilities",
+    "reliability": "reliability",
+    "uncertainty": "uncertainty",
+    "mask": "prediction_mask",
+    "modality": "modality",
+    "status": "status",
+    "availability": "availability",
+    "quality": "quality",
+    "ood_score": "ood_score",
+    "model_version": "model_version",
+    "provenance": "provenance",
+    "explanation": "explanation",
+    "temporal_age": "temporal_age"
+  },
+  "checks": {
+    "missing_modality_all_complete": true,
+    "missing_active_counts": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "missing_coverage_non_increasing": true,
+    "missing_sufficiency_non_increasing": true,
+    "uncertainty_coverage_non_increasing": true,
+    "uncertainty_sufficiency_non_increasing": true,
+    "conflict_non_decreasing": true,
+    "status_all_match": true,
+    "deterministic": true,
+    "quality_supported": true,
+    "ood_supported": true,
+    "temporal_supported_by_contract": true
+  },
+  "experiments": {
+    "missing_modality": [
+      {
+        "scenario": "THREE_AVAILABLE",
+        "statuses": {
+          "EEG": "AVAILABLE",
+          "RET": "AVAILABLE",
+          "MRI": "AVAILABLE"
+        },
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 3,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET",
+              "MRI"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464,
+              0.829730949137217
+            ],
+            "contribution_weights": [
+              0.33715921369870777,
+              0.29113376648995226,
+              0.37170701533149
+            ],
+            "conflict_value": 0.0021392597478919403,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7440725174214686,
+            "evidence_sufficiency": 0.7424807530354363,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET",
+              "MRI"
+            ],
+            "evidence_coverage": 0.7440725174214686,
+            "evidence_sufficiency": 0.7424807530354363,
+            "conflict_value": 0.0021392597478919403,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "MRI_MISSING",
+        "statuses": {
+          "EEG": "AVAILABLE",
+          "RET": "AVAILABLE",
+          "MRI": "MISSING"
+        },
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 3,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464,
+              0.0
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023,
+              0.0
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.46749554128206705,
+            "evidence_sufficiency": 0.46685284475878547,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.46749554128206705,
+            "evidence_sufficiency": 0.46685284475878547,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "RET_MRI_MISSING",
+        "statuses": {
+          "EEG": "AVAILABLE",
+          "RET": "MISSING",
+          "MRI": "MISSING"
+        },
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 3,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.0,
+              0.0
+            ],
+            "contribution_weights": [
+              0.9999999867129542,
+              0.0,
+              0.0
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.25087090605208534,
+            "evidence_sufficiency": 0.25087090605208534,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.25087090605208534,
+            "evidence_sufficiency": 0.25087090605208534,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "ALL_MISSING",
+        "statuses": {
+          "EEG": "MISSING",
+          "RET": "MISSING",
+          "MRI": "MISSING"
+        },
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 3,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  3,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [],
+            "gate_values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contribution_weights": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [],
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "uncertainty_reliability": [
+      {
+        "scenario": "HIGH_CONFIDENCE",
+        "input_reliability": 0.95,
+        "input_uncertainty": 0.05,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.8313745348016144
+            ],
+            "contribution_weights": [
+              0.999999987971727
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.8313745086998791,
+            "evidence_sufficiency": 0.8313745086998791,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.8313745086998791,
+            "evidence_sufficiency": 0.8313745086998791,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "GOOD_CONFIDENCE",
+        "input_reliability": 0.85,
+        "input_uncertainty": 0.15,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7438614267963194
+            ],
+            "contribution_weights": [
+              0.999999986556636
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7438614025209445,
+            "evidence_sufficiency": 0.7438614025209445,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7438614025209445,
+            "evidence_sufficiency": 0.7438614025209445,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "MODERATE_CONFIDENCE",
+        "input_reliability": 0.7,
+        "input_uncertainty": 0.3,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.6125917647883766
+            ],
+            "contribution_weights": [
+              0.9999999836759152
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.6125917432525424,
+            "evidence_sufficiency": 0.6125917432525424,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.6125917432525424,
+            "evidence_sufficiency": 0.6125917432525424,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "LOW_CONFIDENCE",
+        "input_reliability": 0.5,
+        "input_uncertainty": 0.5,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.4375655487777865
+            ],
+            "contribution_weights": [
+              0.9999999771462817
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.4375655308946732,
+            "evidence_sufficiency": 0.4375655308946732,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.4375655308946732,
+            "evidence_sufficiency": 0.4375655308946732,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "conflict": [
+      {
+        "scenario": "AGREEMENT",
+        "EEG_probability": 0.75,
+        "RET_probability": 0.78,
+        "absolute_probability_gap": 0.030000000000000027,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7876179807989669,
+              0.7311081627696867
+            ],
+            "contribution_weights": [
+              0.5186043441394933,
+              0.4813956492760412
+            ],
+            "conflict_value": 0.0009032962238700596,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.758677121338969,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.758677121338969,
+            "conflict_value": 0.0009032962238700596,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "MILD_DISAGREEMENT",
+        "EEG_probability": 0.75,
+        "RET_probability": 0.55,
+        "absolute_probability_gap": 0.19999999999999996,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7876179807989669,
+              0.7311081627696867
+            ],
+            "contribution_weights": [
+              0.5186043441394933,
+              0.4813956492760412
+            ],
+            "conflict_value": 0.03204176486857282,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.7350317187818605,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.7350317187818605,
+            "conflict_value": 0.03204176486857282,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "scenario": "STRONG_DISAGREEMENT",
+        "EEG_probability": 0.85,
+        "RET_probability": 0.15,
+        "absolute_probability_gap": 0.7,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7876179807989669,
+              0.7311081627696867
+            ],
+            "contribution_weights": [
+              0.5186043441394933,
+              0.4813956492760412
+            ],
+            "conflict_value": 0.3901596796555754,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.46309020635005,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7593630511155882,
+            "evidence_sufficiency": 0.46309020635005,
+            "conflict_value": 0.3901596796555754,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "status_eligibility": [
+      {
+        "status": "AVAILABLE",
+        "expected_eligible": true,
+        "expected_ineligible": false,
+        "active_count": 1,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "status": "OOD_WARNING",
+        "expected_eligible": true,
+        "expected_ineligible": false,
+        "active_count": 1,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "status": "STALE_WARNING",
+        "expected_eligible": true,
+        "expected_ineligible": false,
+        "active_count": 1,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "status": "MISSING",
+        "expected_eligible": false,
+        "expected_ineligible": true,
+        "active_count": 0,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [],
+            "gate_values": [
+              0.0
+            ],
+            "contribution_weights": [
+              0.0
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [],
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "status": "FAILED_QC",
+        "expected_eligible": false,
+        "expected_ineligible": true,
+        "active_count": 0,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [],
+            "gate_values": [
+              0.0
+            ],
+            "contribution_weights": [
+              0.0
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [],
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "status": "SERVICE_ERROR",
+        "expected_eligible": false,
+        "expected_ineligible": true,
+        "active_count": 0,
+        "matches_expected": true,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [],
+            "gate_values": [
+              0.0
+            ],
+            "contribution_weights": [
+              0.0
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [],
+            "evidence_coverage": 0.0,
+            "evidence_sufficiency": 0.0,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "quality": [
+      {
+        "quality": 1.0,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.8180573227634814
+            ],
+            "contribution_weights": [
+              0.9999999877759178
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.8180572968900411,
+            "evidence_sufficiency": 0.8180572968900411,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.8180572968900411,
+            "evidence_sufficiency": 0.8180572968900411,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "quality": 0.8,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.6544458598468998
+            ],
+            "contribution_weights": [
+              0.9999999847198974
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.654445837512033,
+            "evidence_sufficiency": 0.654445837512033,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.654445837512033,
+            "evidence_sufficiency": 0.654445837512033,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "quality": 0.6,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.4908343969303181
+            ],
+            "contribution_weights": [
+              0.9999999796265301
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.4908343781340247,
+            "evidence_sufficiency": 0.4908343781340247,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.4908343781340247,
+            "evidence_sufficiency": 0.4908343781340247,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "quality": 0.4,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.3272229340137365
+            ],
+            "contribution_weights": [
+              0.9999999694397957
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.3272229187560165,
+            "evidence_sufficiency": 0.3272229187560165,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.3272229187560165,
+            "evidence_sufficiency": 0.3272229187560165,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "ood": [
+      {
+        "ood_score": 0.0,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7912000178000002
+            ],
+            "contribution_weights": [
+              0.9999999873609711
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7911999920880002,
+            "evidence_sufficiency": 0.7911999920880002,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7911999920880002,
+            "evidence_sufficiency": 0.7911999920880002,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "ood_score": 0.25,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.6161871934287496
+            ],
+            "contribution_weights": [
+              0.9999999837711656
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.6161871734042239,
+            "evidence_sufficiency": 0.6161871734042239,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.6161871734042239,
+            "evidence_sufficiency": 0.6161871734042239,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "ood_score": 0.5,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.47988706876088144
+            ],
+            "contribution_weights": [
+              0.9999999791617644
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.4798870531657651,
+            "evidence_sufficiency": 0.4798870531657651,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.4798870531657651,
+            "evidence_sufficiency": 0.4798870531657651,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "ood_score": 0.75,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.3737364249368156
+            ],
+            "contribution_weights": [
+              0.999999973243176
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.37373641279132674,
+            "evidence_sufficiency": 0.37373641279132674,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.37373641279132674,
+            "evidence_sufficiency": 0.37373641279132674,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "temporal": [
+      {
+        "temporal_age": 0.0,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "temporal_age": 0.5,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "temporal_age": 1.0,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      },
+      {
+        "temporal_age": 2.0,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 1,
+            "fields": {
+              "eta": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "NO_CHANGE_ALREADY_MATCHED",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  1,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG"
+            ],
+            "gate_values": [
+              0.7526127375968489
+            ],
+            "contribution_weights": [
+              0.9999999867129542
+            ],
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG"
+            ],
+            "evidence_coverage": 0.7526127131388379,
+            "evidence_sufficiency": 0.7526127131388379,
+            "conflict_value": 0.0,
+            "conflict_status": "NOT_ESTIMABLE",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        }
+      }
+    ],
+    "determinism": [
+      {
+        "run": 1,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        },
+        "result_sha256": "9FCF6D8CA6BED874851207726120C8F48AE9FF44BF18567C1BC145DC8C7139E5"
+      },
+      {
+        "run": 2,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        },
+        "result_sha256": "9FCF6D8CA6BED874851207726120C8F48AE9FF44BF18567C1BC145DC8C7139E5"
+      },
+      {
+        "run": 3,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        },
+        "result_sha256": "9FCF6D8CA6BED874851207726120C8F48AE9FF44BF18567C1BC145DC8C7139E5"
+      },
+      {
+        "run": 4,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        },
+        "result_sha256": "9FCF6D8CA6BED874851207726120C8F48AE9FF44BF18567C1BC145DC8C7139E5"
+      },
+      {
+        "run": 5,
+        "result": {
+          "execution_status": "COMPLETE",
+          "parameter_audit": {
+            "contract_count": 2,
+            "fields": {
+              "eta": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "clinical_admissibility": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "temporal_lambda": {
+                "strategy": "REPEAT_SINGLE_CANONICAL_SYNTHETIC_ROW",
+                "before_shape": [
+                  1,
+                  6
+                ],
+                "after_shape": [
+                  2,
+                  6
+                ],
+                "canonical_row": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "summary": {
+            "state_dimension": "ELEC",
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "gate_values": [
+              0.7526127375968489,
+              0.6498739233645464
+            ],
+            "contribution_weights": [
+              0.5366273727799052,
+              0.4633726200899023
+            ],
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "fused_latent": null
+          },
+          "observation": {
+            "active_modalities": [
+              "EEG",
+              "RET"
+            ],
+            "evidence_coverage": 0.7012433107543617,
+            "evidence_sufficiency": 0.7002792659710462,
+            "conflict_value": 0.0013747650330931936,
+            "conflict_status": "ESTIMATED",
+            "fused_latent": null,
+            "state_dimension": "ELEC",
+            "status": null
+          }
+        },
+        "result_sha256": "9FCF6D8CA6BED874851207726120C8F48AE9FF44BF18567C1BC145DC8C7139E5"
+      }
+    ]
+  }
+}
