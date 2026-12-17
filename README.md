@@ -95,3 +95,23 @@ python tools/PAPER8_PLOT_NATIVE_RESULTS.py `
 This regenerates the risk-coverage figure and EEG
 participant-level diagnostic table from exported results.
 It does not retrain the EEG predictor.
+
+
+## Manuscript Reproducibility Package
+
+The `reproducibility/` directory contains additional computational materials accompanying the final CES-MEF manuscript and supplementary material.
+
+These materials include:
+
+- Synthetic benchmark experiments
+- Repeated-seed stress experiments
+- Mathematical evidence-audit verification
+- Factor-resolved evidence deficit decomposition
+- Scientific figure-generation scripts
+- Numerical results in CSV format
+- Pinned software dependencies
+- Reproducibility instructions
+
+The original CES-MEF core implementation and fusion equations remain unchanged.
+
+The additional experiments support the mathematical verification, transparency, auditability, and reproducibility of the proposed framework. They do not constitute clinical validation.
